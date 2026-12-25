@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Ilustrasi foto profil (ilustrasi (fiktif))">
+  <rect width="240" height="240" fill="#fde68a"/>
+  <circle cx="120" cy="95" r="45" fill="#f59e0b"/>
+  <path d="M40 220c8-46 42-72 80-72s72 26 80 72z" fill="#f59e0b"/>
+  <text x="120" y="232" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle" fill="#78350f">ilustrasi (fiktif)</text>
+</svg>
