@@ -11,9 +11,9 @@ Saya Rina, siswi SMK (tokoh fiktif untuk contoh) yang sedang belajar membuat hal
 
 ## Profil profesional
 <!-- SK-2: ganti tautan di bawah ini dengan tautanmu sendiri -->
-- Halaman profil: https://USERNAME.github.io/web-profil-NAMA/
-- Profil BuktiKarya: https://buktikarya.id/contributors/NAMA-KAMU
-- LinkedIn: https://www.linkedin.com/in/NAMA-KAMU
+- Halaman profil: https://komarudin-syarif.github.io/web-profil-contoh/
+- Profil BuktiKarya: `https://buktikarya.id/contributors/rina-contoh` *(contoh fiktif)*
+- LinkedIn: `https://www.linkedin.com/in/rina-contoh` *(contoh fiktif)*
 
 ## Artikel saya
 <!-- SK-1: judul dan tautan artikelmu yang sudah terbit; kerangkanya di docs/artikel.md -->
