@@ -5,21 +5,21 @@
 > magang/proyekmu.
 
 ## Tujuan tim
-Satu kalimat: apa yang ingin diselesaikan tim, dan kapan.
+Merapikan dokumentasi jaringan lab komputer (denah, daftar perangkat, langkah perbaikan) dalam 2 minggu.
 
 ## Siapa mengerjakan apa
 | Nama/peran | Tugas | Hasil yang diserahkan |
 |---|---|---|
-| (kamu) | ______ | ______ |
-| ______ | ______ | ______ |
+| Rina (dokumentasi) | menulis langkah perbaikan dan daftar perangkat | docs di repo tim |
+| Teman A (survei) | mendata perangkat dan kabel per meja | tabel perangkat |
 
 ## Kapan
 | Minggu/tanggal | Target |
 |---|---|
-| Minggu 1 | ______ |
-| Minggu 2 | ______ |
+| Minggu 1 | survei perangkat selesai, kerangka dokumentasi disepakati |
+| Minggu 2 | dokumentasi lengkap, diperiksa pembimbing |
 
 ## Bagaimana kami berkoordinasi
-- Tempat diskusi (mis. grup chat, rapat mingguan): ______
-- Tempat menyimpan pekerjaan (mis. repo GitHub, folder Drive): ______
-- Kalau ada yang terlambat atau macet: ______
+- Tempat diskusi: grup chat tim + rapat singkat setiap Senin
+- Tempat menyimpan pekerjaan: satu repo GitHub tim
+- Kalau ada yang macet: kabari di grup paling lambat sehari sebelum target, lalu bagi ulang tugas
