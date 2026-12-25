@@ -17,7 +17,7 @@ Saya Rina, siswi SMK (tokoh fiktif untuk contoh) yang sedang belajar membuat hal
 
 ## Artikel saya
 <!-- SK-1: judul dan tautan artikelmu yang sudah terbit; kerangkanya di docs/artikel.md -->
-- Judul artikel — tautan artikel
+- Repo pertama saya: dari templat sampai halaman profil terbit — `https://rina-contoh.blogspot.com/2027/01/repo-pertama-saya.html` *(contoh fiktif)*; kerangka di [docs/artikel.md](docs/artikel.md)
 
 ## Proyek ini
 <!-- SK-3: masalah, fitur, cara menjalankan, tangkapan layar, yang dipelajari -->
