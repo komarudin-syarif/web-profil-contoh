@@ -48,4 +48,4 @@ Lihat [docs/rencana-tim.md](docs/rencana-tim.md).
 
 ## Penggunaan AI
 <!-- SK-5 -->
-Diisi pada SK-5. Jawaban skenario etika AI ada di [docs/etika-ai.md](docs/etika-ai.md).
+Saya memakai chatbot AI hanya untuk bertanya arti pesan galat git saat push pertama. Isi halaman profil, README, artikel, dan jawaban skenario saya tulis sendiri. Jawaban skenario etika AI ada di [docs/etika-ai.md](docs/etika-ai.md).

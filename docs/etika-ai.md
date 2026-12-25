@@ -5,20 +5,19 @@
 > (tugas "Jawaban 3 Skenario Etika AI").
 
 ## Skenario 1
-**Skenario (salin dari modul):** ______
+**Skenario (salin dari modul):** Teman meminta saya membuatkan tugasnya dengan AI lalu mengumpulkannya atas nama dia. *(contoh fiktif)*
 
-**Jawaban saya:** apa yang akan saya lakukan, dan kenapa.
+**Jawaban saya:** Saya menolak, karena tugas itu harus menunjukkan kemampuan dia sendiri. Saya menawarkan belajar bersama.
 
 ## Skenario 2
-**Skenario (salin dari modul):** ______
+**Skenario (salin dari modul):** AI memberi jawaban konfigurasi router yang terdengar meyakinkan. *(contoh fiktif)*
 
-**Jawaban saya:** ______
+**Jawaban saya:** Saya mengecek ke dokumentasi resmi perangkat dan mencobanya di lab sebelum memakainya.
 
 ## Skenario 3
-**Skenario (salin dari modul):** ______
+**Skenario (salin dari modul):** Saya ingin menempelkan data pelanggan ke chatbot AI untuk dirapikan. *(contoh fiktif)*
 
-**Jawaban saya:** ______
+**Jawaban saya:** Saya tidak menempelkan data pribadi; saya memakai data contoh tanpa nama dan nomor.
 
 ## Penggunaan AI di repo ini
-Tulis jujur: alat AI apa yang kamu pakai, untuk apa (mis. bertanya arti error, merapikan bahasa), dan bagian mana
-yang kamu tulis sendiri. Ringkasannya juga ditulis di bagian "Penggunaan AI" README.
+Saya memakai chatbot AI untuk bertanya arti pesan galat git. Semua teks halaman, README, dan jawaban di berkas ini saya tulis sendiri.
