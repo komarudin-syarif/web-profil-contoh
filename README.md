@@ -7,7 +7,7 @@
 
 ## Tentang saya
 <!-- SK-0: ganti kalimat di bawah ini dengan satu kalimat tentang dirimu -->
-Saya Rina, siswi SMK (tokoh fiktif untuk contoh) yang sedang belajar membuat halaman profil dan dokumentasi.
+Saya Rina, siswi SMK (tokoh fiktif untuk contoh) yang sedang belajar membuat halaman profil, menulis dokumentasi, dan memakai Git.
 
 ## Profil profesional
 <!-- SK-2: ganti tautan di bawah ini dengan tautanmu sendiri -->
