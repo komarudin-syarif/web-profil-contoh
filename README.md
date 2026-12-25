@@ -1,4 +1,4 @@
-# Web Profil — Nama Kamu
+# Web Profil — Rina Contoh
 
 > **Ini repo pertamamu untuk Standar Karya.** Bagian di atas garis tebal adalah **milikmu**: isi sedikit demi sedikit
 > mengikuti langkah SK-0 sampai SK-5 di panduan. Panduan lengkapnya ada di bawah garis tebal.
@@ -7,7 +7,7 @@
 
 ## Tentang saya
 <!-- SK-0: ganti kalimat di bawah ini dengan satu kalimat tentang dirimu -->
-Satu kalimat tentang dirimu.
+Saya Rina, siswi SMK (tokoh fiktif untuk contoh) yang sedang belajar membuat halaman profil dan dokumentasi.
 
 ## Profil profesional
 <!-- SK-2: ganti tautan di bawah ini dengan tautanmu sendiri -->
